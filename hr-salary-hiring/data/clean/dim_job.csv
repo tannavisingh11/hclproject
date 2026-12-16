@@ -1,0 +1,34 @@
+job_key,job_title,department_key
+1,Customer Success Manager,1
+2,Support Associate,1
+3,Support Team Lead,1
+4,DevOps Engineer,2
+5,Engineering Manager,2
+6,QA Engineer,2
+7,Senior Software Engineer,2
+8,Software Engineer,2
+9,Accountant,3
+10,Auditor,3
+11,Finance Manager,3
+12,Financial Analyst,3
+13,HR Business Partner,4
+14,HR Executive,4
+15,HR Manager,4
+16,Recruiter,4
+17,Content Strategist,5
+18,Logistics Coordinator,5
+19,Marketing Executive,5
+20,Marketing Manager,5
+21,SEO Specialist,5
+22,Logistics Coordinator,6
+23,Operations Associate,6
+24,Operations Manager,6
+25,Data Scientist,7
+26,ML Engineer,7
+27,R&D Manager,7
+28,Research Scientist,7
+29,Account Manager,8
+30,Business Development Rep,8
+31,Operations Associate,8
+32,Sales Executive,8
+33,Sales Manager,8

@@ -1,0 +1,517 @@
+employee_id,first_name,last_name,department,job_title,hire_date,salary,status,last_updated
+E0007,Neha,Nair,Engineering,Senior Software Engineer,2025-01-24,"1,825,000",Active,2026-06-21
+E0121,Meera,Nair,Sales,Business Development Rep,30/07/2021,450000,Active,2026-11-28
+E0136,Vikram,Mehta,Sales,Sales Executive,2026-11-27,450000,Active,2026-06-09
+E0021,Vikram,Gupta,Engineering,DevOps Engineer,26-Mar-2026,1150000,Active,2026-09-17
+E0198,Isha,Verma,Sales,Account Manager,2025-06-28,1425000,Active,2026-09-10
+E0052,Rahul,Sharma,Engineering,Software Engineer,2026-05-14,1000000,Resigned,2026-08-07
+E0113,Siddharth,Sharma,ENGINEERING,Senior Software Engineer,09/03/2022,INR 2275000,Active,2026-11-26
+E0369,Siddharth,Sharma,Operations,Operations Associate,22/03/2026,775000,Active,2026-09-18
+E0444,Pooja,Singh,Customer Support,Support Associate,2018-03-29,"750,000",Resigned,2026-09-30
+E0042,Ananya,Verma,Engineering,Engineering Manager,2020-05-24,1725000,Active,2026-07-23
+E0400,Pooja,Singh,OPERATIONS,Operations Manager,2026-05-06,"500,000",Resigned,2026-06-07
+E0309,Arjun,Reddy,Human Resources,HR Business Partner,10/02/2025,800000,Active,2026-10-23
+E0169,Isha,Khan,Sales,Business Development Rep,2023-04-21,INR 1225000,Active,2026-09-19
+E0105,Siddharth,Verma,ENGINEERING,DevOps Engineer,2025-12-25,1375000,Active,2026-10-17
+E0304,Priya,Joshi,Finance,Accountant,2026-02-08,1725000,Active,2026-06-02
+E0032,Aditya,Patel,Engineering,DevOps Engineer,23/12/2022,2325000,Resigned,2026-10-21
+E0181,Rahul,Gupta,SALES,Business Development Rep,15/08/2019,1100000,Active,2026-10-30
+E0009,Karan,Mehta,Engineering,QA Engineer,2025-12-16,1800000,Active,2026-07-14
+E0310,Meera,Das,Human Resources,Recruiter,2022-02-11,1125000,Active,2026-06-09
+E0439,Rohan,Reddy,Customer Support,Support Associate,2026-03-24,INR 800000,Active,2026-06-24
+E0132,Arjun,Khan,Sales,Sales Manager,2021-07-16,1350000,Active,2026-09-06
+E0220,Vikram,Joshi,Marketing,SEO Specialist,2023-11-29,675000,Resigned,2026-06-07
+E0207,Neha,Verma,Sales,Sales Manager,2021-12-03,1100000,Active,2026-12-06
+E0336,Rohan,Verma,Human Resources,Recruiter,01/07/2025,575000,Active,2026-10-23
+E0476,Rahul,Das,Research & Development,ML Engineer,2025-11-23,2400000,Resigned,2026-11-19
+E0129,Sneha,Gupta,Sales,Account Manager,15-Jul-2019,"1,075,000",Active,2026-10-28
+E0298,Divya,Patel,Finance,Finance Manager,2024-09-11,1100000,Active,2026-12-02
+E0130,Vikram,Singh,  sales ,Business Development Rep,2024-08-23,675000,Active,2026-09-28
+E0056,Ananya,Das,Engineering,QA Engineer,2024-12-07,1400000,Active,2026-08-15
+E0320,Rohan,Patel,Human Resources,Recruiter,2023-11-21,575000,Active,2026-09-01
+E0110,Ananya,Gupta,Engineering,QA Engineer,2023-09-11,1200000,Resigned,2026-10-19
+E0161,Rahul,Mehta,Sales,Sales Executive,26/08/2027,1425000,Active,2026-12-02
+E0259,Vikram,Patel,Marketing,Marketing Executive,2022-02-10,750000,Active,2026-08-05
+E0443,Vikram,Sharma,Customer Support,Support Team Lead,2018-02-14,500000,Active,2026-11-01
+E0057,Vikram,Singh,Engineering,DevOps Engineer,2025-07-14,1850000,Resigned,2026-11-05
+E0022,Karan,Joshi,Engineering,Senior Software Engineer,24/07/2025,2400000,Active,2026-09-21
+E0460,Isha,Nair,Customer Support,Customer Success Manager,2019-08-15,"450,000",Active,2026-12-07
+E0188,Vikram,Reddy,Sales,Sales Executive,2024-03-13,1400000,Active,2026-11-15
+E0281,Isha,Gupta,Finance,Financial Analyst,2025-11-27,1750000,Active,2026-09-06
+E0499,Pooja,Gupta,Research & Development,Research Scientist,08/02/2025,2275000,Active,2026-08-05
+E0043,Arjun,Joshi,Engineering,DevOps Engineer,27/01/2022,850000,Active,2026-08-10
+E0335,Isha,Joshi,HR,HR Executive,2025-07-04,1175000,Active,2026-10-31
+E0221,Sneha,Khan,Marketing,Marketing Manager,02/03/2026,650000,Active,2026-09-23
+E0087,Arjun,Joshi,Engineering,Software Engineer,2024-04-07,850000,Active,2026-10-04
+E0407,Karan,Gupta,Operations,Operations Manager,24/02/2020,"500,000",Active,2026-09-13
+E0026,Pooja,Singh,Engineering,DevOps Engineer,08-Apr-2025,850000,Active,2026-08-30
+E0040,Meera,Reddy,Engineering,QA Engineer,05/10/2020,1900000,Active,2026-11-15
+E0345,Siddharth,Nair,Finance,Logistics Coordinator,2023-12-27,700000,Active,2026-10-29
+E0349,Divya,Nair,Operations,Operations Manager,10-Mar-2019,650000,Active,2026-06-30
+E0391,Arjun,Gupta,Operations,Logistics Coordinator,2020-05-17,1050000,Active,2026-06-08
+E0195,Karan,Reddy,Sales,Business Development Rep,25/05/2023,1250000,Active,2026-09-16
+E0097,Priya,Gupta,ENGINEERING,Senior Software Engineer,2025-06-05,850000,Active,2026-10-21
+E0397,Ananya,Joshi,Operations,Operations Manager,2026-04-02,INR 550000,Active,2026-06-12
+E0049,Rahul,Iyer,Engineering,Senior Software Engineer,2022-12-26,,Active,2026-09-29
+E0186,Sneha,Reddy,Sales,Sales Manager,2026-07-18,"850,000",Active,2026-11-01
+E0367,Aditya,Singh,OPERATIONS,Logistics Coordinator,11-Sep-2025,600000,Active,2026-08-26
+E0205,Sneha,Mehta,Sales,Sales Executive,2024-07-03,475000,Active,2026-10-08
+E0069,Isha,Reddy,Engineering,Engineering Manager,2023-02-01,1050000,Active,2026-10-28
+E0416,Aarav,Iyer,Cust. Support,Customer Success Manager,01/07/2023,450000,Active,2026-08-11
+E0474,Aditya,Mehta,Research & Development,Data Scientist,14/01/2025,2150000,Resigned,2026-08-06
+E0382,Pooja,Iyer,Operations,Operations Associate,2021-11-23,925000,Active,2026-06-04
+E0470,Arjun,Singh,Customer Support,Support Team Lead,2022-09-24,875000,Active,2026-06-27
+E0326,Rohan,Reddy,Human Resources,HR Business Partner,17/11/2026,950000,Active,2026-09-26
+E0295,Karan,Nair,Finance,Financial Analyst,2023-06-20,900000,Resigned,2026-07-25
+E0276,Ananya,Sharma,Finance,Financial Analyst,17/03/2024,725000,Active,2026-09-22
+E0225,Meera,Verma,Marketing,Content Strategist,2025-05-02,"1,200,000",Active,2026-10-20
+E0299,Pooja,Reddy,Finance,Financial Analyst,2023-07-31,550000,Active,2026-12-07
+E0005,Rohan,Iyer,Engineering,Software Engineer,2023-06-26,1725000,Active,2026-12-04
+E0117,Meera,Khan,Engineering,Engineering Manager,2020-04-07,"2,275,000",Active,2026-07-05
+E0177,Rahul,Singh,Sales,Sales Manager,09/02/2025,950000,Active,2026-10-09
+E0157,Isha,Verma,Sales,Sales Executive,2026-11-30,1375000,Active,2026-07-26
+E0467,Meera,Mehta,Customer Support,Support Associate,2025-05-18,750000,Active,2026-11-22
+E0065,Siddharth,Nair,Engineering,Engineering Manager,2023-10-08,INR 1450000,Active,2026-09-30
+E0031,Isha,Khan,Engineering,DevOps Engineer,2021-07-25,2225000,Active,2026-06-01
+E0064,Ananya,Khan,Engineering,Senior Software Engineer,2025-12-08,1600000,Active,2026-08-21
+E0339,Aarav,Khan,hr,HR Executive,2022-02-13,525000,Resigned,2026-07-07
+E0206,Aarav,Iyer,SALES,Business Development Rep,2019-07-18,1475000,Active,2026-06-05
+E0308,Isha,Gupta,Human Resources,HR Executive,2026-09-26,575000,Active,2026-10-13
+E0134,Arjun,Sharma,Sales,Sales Executive,2026-09-12,1325000,Resigned,2026-07-29
+E0151,Ananya,Mehta,Sales,Sales Executive,02/07/2020,1275000,Active,2026-08-22
+E0138,Vikram,Joshi,SALES,Sales Manager,19-May-2024,1325000,Active,2026-10-02
+E0357,Priya,Das,Operations,Logistics Coordinator,05/08/2024,450000,Active,2026-08-03
+E0375,Aditya,Verma,  operations ,Operations Manager,2025-02-22,650000,Resigned,2026-07-06
+E0376,Aditya,Gupta,Operations,Operations Manager,15-Mar-2026,425000,Active,2026-11-04
+E0071,Meera,Khan,Engineering,Senior Software Engineer,2022-09-06,750000,Active,2026-11-21
+E0091,Ananya,Das,Engineering,Senior Software Engineer,02/10/2022,2325000,Active,2026-07-20
+E0066,Siddharth,Patel,Engineering,Senior Software Engineer,2026-05-22,2000000,Active,2026-11-08
+E0263,Sneha,Iyer,  finance ,Auditor,2023-04-13,1475000,Active,2026-08-13
+E0173,Meera,Joshi,Sales,Sales Manager,2019-01-22,875000,Active,2026-06-20
+E0436,Rohan,Reddy,Customer Support,Support Team Lead,2025-01-01,,Active,2026-09-16
+E0472,Pooja,Verma,R&D,Data Scientist,2026-11-24,1525000,Active,2026-11-15
+E0399,Neha,Singh,Operations,Logistics Coordinator,2024-06-04,1050000,Active,2026-09-03
+E0437,Sneha,Iyer,Customer Support,Support Team Lead,06/06/2027,675000,Active,2026-10-01
+E0318,Aditya,Reddy,Human Resources,HR Executive,18/08/2024,950000,Active,2026-09-05
+E0224,Divya,Patel,Marketing,Content Strategist,25/12/2025,1050000,Active,2026-10-09
+E0092,Karan,Das,Engineering,DevOps Engineer,2022-10-29,"2,350,000",Active,2026-08-12
+E0288,Vikram,Joshi,Finance,Finance Manager,22/10/2021,925000,Active,2026-11-20
+E0011,Priya,Singh,Engineering,Software Engineer,2025-07-25,1150000,Active,2026-10-24
+E0475,Isha,Iyer,Research & Development,R&D Manager,26-Oct-2025,2250000,Active,2026-07-19
+E0211,Aditya,Joshi,Marketing,Marketing Manager,2022-11-28,600000,Active,2026-06-13
+E0196,Sneha,Singh,Sales,Account Manager,2026-01-27,INR 1100000,Active,2026-10-20
+E0223,Siddharth,Gupta,Marketing,Marketing Manager,2026-06-13,1075000,Active,2026-10-19
+E0045,Isha,Joshi,Engineering,Software Engineer,2020-12-19,2225000,Active,2026-09-03
+E0370,Karan,Das,Operations,Operations Associate,2026-06-04,"500,000",Resigned,2026-08-10
+E0390,Ananya,Sharma,OPERATIONS,Operations Manager,2020-01-06,500000,Resigned,2026-10-12
+E0083,Vikram,Iyer,Engineering,Senior Software Engineer,2025-11-30,1150000,Active,2026-10-16
+E0429,Neha,Verma,Customer Support,Support Team Lead,2025-12-06,575000,Active,2026-08-17
+E0002,Rohan,Nair,Engineering,DevOps Engineer,17/02/2018,1075000,Active,2026-06-07
+E0384,Pooja,Verma,Operations,Operations Associate,2024-01-08,"600,000",Active,2026-06-16
+E0218,Siddharth,Sharma,Marketing,Content Strategist,2019-11-27,775000,Active,2026-10-24
+E0086,Pooja,Reddy,Engineering,Senior Software Engineer,2024-06-30,2050000,Active,2026-10-31
+E0128,Priya,Patel,Sales,Sales Manager,2023-03-16,675000,Active,2026-11-22
+E0302,Rahul,Patel,Finance,Auditor,2026-11-25,"1,450,000",Active,2026-12-05
+E0398,Aditya,Verma,Operations,Logistics Coordinator,2026-06-09,"650,000",Active,2026-06-03
+E0216,Neha,Khan,Marketing,Marketing Executive,30/06/2025,1025000,Active,2026-11-11
+E0118,Rohan,Patel,Engineering,DevOps Engineer,17/09/2022,"1,150,000",Active,2026-12-03
+E0047,Neha,Singh,Engineering,Senior Software Engineer,01-Jul-2025,2025000,Resigned,2026-09-13
+E0332,Karan,Khan,Human Resources,HR Business Partner,05/02/2025,"1,300,000",Active,2026-09-13
+E0280,Rohan,Joshi,FINANCE,Accountant,05-Feb-2026,1775000,Active,2026-08-13
+E0072,Aditya,Das,Engineering,Senior Software Engineer,2026-03-07,2375000,Active,2026-09-09
+E0189,Aditya,Gupta,Sales,Sales Executive,2022-07-12,1100000,Active,2026-07-03
+E0184,Priya,Khan,Sales,Account Manager,2022-09-01,950000,Resigned,2026-09-24
+E0135,Neha,Singh,Sales,Account Manager,2024-12-13,1225000,Active,2026-11-22
+E0150,Rahul,Gupta,  sales ,Sales Executive,2022-03-16,1475000,Active,2026-07-15
+E0401,Meera,Joshi,Operations,Logistics Coordinator,21/12/2024,"1,175,000",Resigned,2026-06-01
+E0412,Siddharth,Verma,Customer Support,Support Associate,2020-02-01,875000,Resigned,2026-07-04
+E0444,Pooja,Singh,Human Resources,Support Associate,2018-03-29,950000,Resigned,2026-08-31
+E0194,Siddharth,Nair,Sales,Sales Manager,18-Aug-2025,"650,000",Active,2026-09-29
+E0283,Ananya,Gupta,Finance,Auditor,2024-04-24,1575000,Active,2026-08-16
+E0498,Pooja,Reddy,Research & Development,ML Engineer,10/12/2018,"1,075,000",Active,2026-10-25
+E0179,Arjun,Singh,  sales ,Account Manager,2024-12-01,475000,Resigned,2026-11-08
+E0156,Arjun,Nair,SALES,Sales Manager,2023-11-02,"975,000",Active,2026-11-02
+E0101,Sneha,Sharma,Engineering,DevOps Engineer,2023-11-01,1500000,Active,2026-08-13
+E0387,Karan,Gupta,  operations ,Operations Manager,28/10/2022,950000,Active,2026-11-22
+E0238,Rahul,Singh,Marketing,Marketing Manager,18/08/2020,650000,Active,2026-08-14
+E0317,Priya,Verma,Human Resources,HR Manager,2021-02-08,775000,Active,2026-10-31
+E0249,Pooja,Sharma,Marketing,SEO Specialist,2022-02-26,1375000,Active,2026-12-03
+E0394,Arjun,Verma,Operations,Operations Manager,2025-03-01,575000,Active,2026-06-12
+E0286,Meera,Singh,Finance,Accountant,2020-01-18,INR 1075000,Active,2026-06-13
+E0360,Vikram,Singh,Operations,Operations Associate,2025-10-19,675000,Active,2026-10-16
+E0014,Pooja,Verma,Engineering,Software Engineer,2026-03-20,1775000,Active,2026-09-17
+E0222,Karan,Nair,Marketing,SEO Specialist,2025-09-09,600000,Active,2026-06-19
+E0095,Ananya,Sharma,Engineering,Engineering Manager,2022-09-03,1450000,Active,2026-06-14
+E0300,Vikram,Sharma,Finance,Finance Manager,26/10/2024,1250000,Active,2026-07-10
+E0076,Rohan,Mehta,Engineering,Software Engineer,2025-05-07,"1,050,000",Active,2026-07-10
+E0256,Arjun,Nair,Marketing,Marketing Manager,07/05/2021,675000,Active,2026-08-16
+E0185,Ananya,Reddy,Sales,Sales Executive,15/07/2027,450000,Active,2026-09-21
+E0442,Arjun,Mehta,Customer Support,Support Team Lead,2022-02-19,325000,Active,2026-10-04
+E0421,Meera,Sharma,Customer Support,Support Team Lead,2019-08-30,675000,Active,2026-07-30
+E0346,Rohan,Nair,  operations ,Operations Associate,02-Oct-2025,525000,Active,2026-09-26
+E0089,Meera,Iyer,Engineering,Senior Software Engineer,25/10/2022,1325000,Active,2026-08-28
+E0418,Pooja,Sharma,Cust. Support,Support Associate,2022-03-12,600000,Active,2026-10-13
+E0231,Rohan,Patel,Marketing,Content Strategist,2024-10-09,675000,Active,2026-11-05
+E0215,Rahul,Mehta,MARKETING,SEO Specialist,2022-11-05,1125000,Active,2026-09-22
+E0403,Priya,Gupta,Operations,Operations Manager,2022-01-23,INR 1225000,Resigned,2026-10-12
+E0082,Rahul,Sharma,Engineering,DevOps Engineer,2025-02-24,"1,425,000",Active,2026-09-26
+E0314,Arjun,Joshi,Human Resources,HR Executive,11-Jun-2021,425000,Active,2026-07-07
+E0358,Divya,Sharma,Operations,Logistics Coordinator,2022-02-14,"775,000",Resigned,2026-07-31
+E0350,Sneha,Reddy,OPERATIONS,Operations Manager,2020-07-17,750000,Active,2026-09-07
+E0245,Ananya,Gupta,Marketing,Marketing Executive,23/06/2023,950000,Active,2026-07-07
+E0461,Pooja,Joshi,Customer Support,Support Team Lead,2025-09-21,"850,000",Active,2026-11-29
+E0448,Isha,Nair,Customer Support,Support Associate,2024-07-17,875000,Active,2026-10-16
+E0075,Arjun,Verma,Engineering,DevOps Engineer,2018-10-04,"800,000",Resigned,2026-07-28
+E0230,Sneha,Gupta,Marketing,SEO Specialist,2026-04-26,INR 750000,Resigned,2026-08-12
+E0116,Pooja,Das,Engineering,QA Engineer,2024-05-19,1400000,Active,2026-09-29
+E0039,Ananya,Verma,Engineering,Engineering Manager,2021-05-16,925000,Active,2026-06-18
+E0038,Divya,Khan,Engineering,QA Engineer,07/02/2026,725000,Active,2026-10-23
+E0495,Ananya,Mehta,Research & Development,Data Scientist,24/12/2024,1150000,Active,2026-06-27
+E0163,Meera,Verma,Sales,Sales Manager,08/07/2026,525000,Active,2026-07-28
+E0497,Karan,Reddy,r&d,R&D Manager,2022-01-21,1950000,Resigned,2026-11-24
+E0036,Meera,Nair,Engineering,Engineering Manager,11/02/2018,1425000,Active,2026-10-12
+E0056,Ananya,Das,Engineering,QA Engineer,2024-12-07,1400000,Active,2026-08-15
+E0341,Siddharth,Das,Operations,Operations Manager,2023-02-04,625000,Active,2026-06-30
+E0258,Arjun,Patel,  marketing ,Marketing Executive,2024-10-05,775000,Resigned,2026-08-28
+E0208,Rahul,Gupta,SALES,Sales Executive,2023-06-23,1300000,Active,2026-11-23
+E0462,Aditya,Gupta,Customer Support,Customer Success Manager,2026-01-15,425000,Active,2026-07-22
+E0127,Isha,Verma,Sales,Sales Executive,22/12/2023,725000,Active,2026-08-23
+E0383,Neha,Reddy,Operations,Operations Associate,19-Oct-2023,750000,Active,2026-07-15
+E0365,Aditya,Joshi,Operations,Operations Manager,2022-07-08,775000,Active,2026-10-27
+E0404,Isha,Das,Operations,Logistics Coordinator,2023-02-13,"900,000",Active,2026-11-11
+E0176,Rohan,Iyer,Sales,Sales Executive,2022-10-29,INR 850000,Active,2026-08-19
+E0431,Rahul,Gupta,Customer Support,Customer Success Manager,2026-11-11,"850,000",Active,2026-10-29
+E0424,Sneha,Singh,Customer Support,Customer Success Manager,24-Dec-2022,"550,000",Active,2026-11-28
+E0018,Divya,Mehta,Engineering,Engineering Manager,2024-03-19,1325000,Active,2026-10-14
+E0270,Rahul,Singh,Finance,Accountant,01-May-2022,1075000,Active,2026-08-24
+E0366,Aarav,Das,Operations,Operations Associate,23-Aug-2025,"950,000",Active,2026-06-17
+E0046,Vikram,Iyer,Engineering,Senior Software Engineer,2019-07-06,INR 2225000,Active,2026-06-11
+E0114,Pooja,Verma,Engineering,Software Engineer,2026-11-08,2050000,Active,2026-08-19
+E0025,Rohan,Joshi,Engineering,Senior Software Engineer,2022-09-06,1075000,Active,2026-10-25
+E0235,Divya,Mehta,Marketing,SEO Specialist,2023-12-17,800000,Active,2026-11-24
+E0458,Arjun,Reddy,Customer Support,Support Associate,05/06/2022,"525,000",Active,2026-11-26
+E0419,Meera,Mehta,Cust. Support,Customer Success Manager,15-Jul-2025,850000,Active,2026-10-18
+E0153,Siddharth,Reddy,Sales,Sales Executive,24-Apr-2023,INR 1450000,Active,2026-11-16
+E0483,Rahul,Das,Research & Development,ML Engineer,2025-09-07,"1,525,000",Resigned,2026-08-20
+E0030,Ananya,Sharma,Engineering,Engineering Manager,17/02/2025,2275000,Active,2026-07-13
+E0125,Rohan,Reddy,Sales,Business Development Rep,2026-11-17,1200000,Active,2026-10-17
+E0333,Pooja,Gupta,Human Resources,HR Business Partner,04-Dec-2021,"575,000",Active,2026-09-05
+E0271,Divya,Nair,Finance,Accountant,2022-07-04,1400000,Active,2026-07-01
+E0190,Rohan,Mehta,Sales,Business Development Rep,2024-01-10,800000,Active,2026-07-25
+E0083,Vikram,Iyer,Engineering,Senior Software Engineer,2025-11-30,1150000,Active,2026-10-16
+E0432,Sneha,Iyer,  customer support ,Support Team Lead,2025-05-31,400000,Active,2026-11-27
+E0262,Priya,Verma,Finance,Auditor,2022-08-30,625000,Active,2026-06-02
+E0313,Priya,Singh,HR,Recruiter,18-Oct-2026,925000,Active,2026-06-20
+E0323,Neha,Joshi,  human resources ,HR Executive,2024-06-15,1350000,Active,2026-09-14
+E0214,Isha,Verma,Marketing,Marketing Manager,02/04/2024,950000,Active,2026-06-21
+E0487,Karan,Sharma,  research & development ,Research Scientist,2024-05-07,"1,325,000",Active,2026-08-19
+E0251,Meera,Das,Marketing,Marketing Executive,2024-03-28,"925,000",Active,2026-09-06
+E0202,Isha,Verma,Sales,Sales Manager,2021-03-04,450000,Active,2026-11-07
+E0306,Priya,Nair,Human Resources,HR Manager,2025-01-09,"400,000",Active,2026-06-04
+E0112,Aarav,Mehta,Engineering,Engineering Manager,2023-01-28,1025000,Active,2026-10-06
+E0379,Neha,Iyer,Engineering,Logistics Coordinator,2027-03-04,775000,Active,2026-11-19
+E0380,Divya,Das,Operations,Operations Associate,04-Dec-2026,1175000,Active,2026-11-03
+E0227,Pooja,Joshi,Marketing,Marketing Manager,22-Oct-2025,"475,000",Resigned,2026-11-12
+E0178,Karan,Reddy,Sales,Sales Manager,2025-11-27,1300000,Active,2026-07-08
+E0209,Siddharth,Das,Sales,Business Development Rep,2024-03-10,475000,Active,2026-09-26
+E0054,Aditya,Nair,Engineering,Senior Software Engineer,29/12/2022,1450000,Active,2026-10-16
+E0303,Neha,Gupta,Finance,Financial Analyst,2025-09-08,750000,Resigned,2026-11-12
+E0389,Ananya,Khan,Operations,Operations Manager,2024-06-07,,Active,2026-07-15
+E0329,Karan,Khan,Human Resources,HR Business Partner,2021-07-23,"1,475,000",Active,2026-11-25
+E0124,Vikram,Verma,Sales,Business Development Rep,2025-05-16,"775,000",Active,2026-11-14
+E0279,Aarav,Iyer,Finance,Finance Manager,2025-04-22,1250000,Active,2026-08-28
+E0319,Isha,Gupta,Human Resources,HR Manager,13-Nov-2019,725000,Active,2026-06-19
+E0063,Aarav,Verma,Engineering,DevOps Engineer,23/12/2021,1575000,Active,2026-08-03
+E0272,Siddharth,Patel,Finance,Financial Analyst,2023-09-15,1700000,Resigned,2026-08-19
+E0062,Siddharth,Iyer,Engineering,Engineering Manager,23/12/2021,"1,350,000",Active,2026-07-08
+E0500,Meera,Khan,Research & Development,Data Scientist,2022-01-26,1100000,Active,2026-06-11
+E0152,Aarav,Gupta,Sales,Sales Manager,04/08/2019,975000,Active,2026-09-30
+E0330,Pooja,Nair,Human Resources,Recruiter,2022-05-24,1300000,Active,2026-06-30
+E0252,Vikram,Mehta,Marketing,Content Strategist,2018-12-25,500000,Active,2026-08-20
+E0137,Neha,Das,Sales,Account Manager,01/06/2019,750000,Active,2026-07-22
+E0078,Neha,Gupta,  engineering ,Engineering Manager,2024-02-28,"2,025,000",Active,2026-08-19
+E0455,Ananya,Nair,  customer support ,Support Associate,02/10/2025,"925,000",Active,2026-08-07
+E0353,Aarav,Khan,Operations,Operations Associate,2021-07-16,1275000,Active,2026-10-05
+E0261,Ananya,Nair,Finance,Financial Analyst,2021-12-09,1675000,Active,2026-07-30
+E0143,Divya,Mehta,SALES,Business Development Rep,24-Jan-2020,1450000,Active,2026-10-05
+E0084,Pooja,Khan,Engineering,DevOps Engineer,2025-10-31,"1,150,000",Active,2026-06-23
+E0423,Priya,Singh,Customer Support,Customer Success Manager,2026-07-18,550000,Active,2026-07-15
+E0204,Meera,Das,SALES,Account Manager,2022-01-01,"1,075,000",Active,2026-09-15
+E0284,Siddharth,Mehta,Finance,Auditor,27/04/2024,825000,Active,2026-08-10
+E0210,Priya,Patel,Sales,Account Manager,13/04/2019,1375000,Active,2026-08-19
+E0373,Aarav,Singh,Operations,Logistics Coordinator,2019-10-31,"575,000",Active,2026-06-03
+E0027,Isha,Iyer,Engineering,DevOps Engineer,2026-01-28,1850000,Resigned,2026-06-26
+E0469,Divya,Das,Customer Support,Customer Success Manager,2024-08-04,925000,Active,2026-09-26
+E0033,Pooja,Gupta,Engineering,Senior Software Engineer,2022-01-30,1675000,Active,2026-08-20
+E0148,Rohan,Mehta,Sales,Account Manager,2024-11-01,1475000,Active,2026-08-25
+E0488,Vikram,Verma,  research & development ,R&D Manager,05-Jun-2024,1225000,Active,2026-08-16
+E0254,Priya,Das,Marketing,Content Strategist,14/10/2024,725000,Active,2026-10-13
+E0291,Aditya,Joshi,Finance,Finance Manager,29/07/2025,700000,Active,2026-10-16
+E0307,Aarav,Joshi,Human Resources,HR Business Partner,2024-05-26,INR 425000,Active,2026-11-20
+E0044,Priya,Sharma,ENGINEERING,QA Engineer,2025-11-23,2375000,Active,2026-09-22
+E0217,Priya,Verma,Marketing,Marketing Manager,2023-12-14,550000,Active,2026-11-03
+E0392,Rahul,Iyer,  operations ,Logistics Coordinator,2024-05-14,1025000,Active,2026-06-20
+E0123,Ananya,Khan,Sales,Sales Executive,21-Aug-2024,"425,000",Active,2026-11-15
+E0377,Sneha,Khan,Operations,Logistics Coordinator,2025-11-18,1050000,Resigned,2026-11-05
+E0426,Divya,Gupta,Customer Support,Support Team Lead,2018-01-29,"475,000",Active,2026-10-13
+E0244,Divya,Verma,MARKETING,Marketing Manager,08/10/2024,675000,Resigned,2026-11-22
+E0441,Isha,Gupta,Customer Support,Support Associate,2020-04-15,975000,Active,2026-10-20
+E0406,Arjun,Reddy,Operations,Logistics Coordinator,17/06/2025,650000,Active,2026-06-20
+E0250,Aarav,Nair,Marketing,Marketing Manager,02/12/2022,1175000,Active,2026-10-26
+E0233,Rahul,Nair,Marketing,Marketing Executive,2025-01-15,475000,Resigned,2026-10-26
+E0167,Isha,Khan,Sales,Sales Manager,08-Jun-2020,"1,200,000",Active,2026-10-24
+E0477,Neha,Joshi,R&D,Data Scientist,2026-12-03,2575000,Active,2026-06-25
+E0094,Arjun,Sharma,Engineering,Software Engineer,2024-12-23,2300000,Active,2026-10-04
+E0452,Arjun,Reddy,Customer Support,Customer Success Manager,2026-02-04,350000,Active,2026-10-20
+E0187,Priya,Mehta,Sales,Sales Manager,2019-02-18,1025000,Active,2026-08-04
+E0395,Aarav,Singh,Sales,Operations Associate,16-Jul-2023,1375000,Active,2026-07-10
+E0359,Karan,Das,Operations,Operations Manager,2025-12-30,925000,Active,2026-11-05
+E0115,Aarav,Joshi,Engineering,DevOps Engineer,2019-02-28,1475000,Active,2026-07-10
+E0119,Divya,Nair,Engineering,Engineering Manager,2026-09-08,2175000,Active,2026-10-02
+E0241,Aarav,Verma,Marketing,Marketing Manager,03/05/2024,INR 625000,Active,2026-06-13
+E0312,Rohan,Khan,Human Resources,HR Manager,18-Jun-2024,"1,025,000",Active,2026-06-25
+E0361,Sneha,Reddy,Operations,Operations Manager,2022-10-21,"600,000",Active,2026-11-21
+E0234,Arjun,Mehta,Marketing,Content Strategist,2025-08-02,1025000,Active,2026-11-08
+E0050,Meera,Singh,Engineering,DevOps Engineer,2022-04-27,1075000,Active,2026-09-11
+E0342,Aarav,Reddy,Operations,Operations Manager,2020-03-25,"1,225,000",Active,2026-10-11
+E0422,Sneha,Verma,Customer Support,Support Associate,2025-05-17,675000,Active,2026-12-06
+E0355,Meera,Patel,Operations,Operations Associate,03-Oct-2022,625000,Active,2026-10-23
+E0492,Aditya,Mehta,  research & development ,Data Scientist,2025-11-16,1000000,Resigned,2026-11-17
+E0041,Aarav,Mehta,Engineering,Engineering Manager,2022-12-06,875000,Active,2026-08-07
+E0430,Rahul,Gupta,Customer Support,Support Associate,2025-08-12,850000,Resigned,2026-11-14
+E0102,Divya,Das,Engineering,DevOps Engineer,30/04/2019,2275000,Active,2026-11-08
+E0343,Sneha,Joshi,Operations,Operations Associate,2022-08-07,"1,250,000",Active,2026-09-12
+E0301,Karan,Reddy,Finance,Financial Analyst,06/05/2023,"1,150,000",Active,2026-11-23
+E0183,Rohan,Mehta,Sales,Sales Executive,16/09/2024,825000,Active,2026-12-07
+E0229,Sneha,Gupta,Marketing,Marketing Manager,29-Jan-2024,1225000,Active,2026-08-17
+E0092,Karan,Das,Engineering,DevOps Engineer,2022-10-29,"2,350,000",Active,2026-08-12
+E0201,Pooja,Khan,Sales,Sales Executive,2026-01-10,"675,000",Active,2026-10-19
+E0219,Priya,Nair,Marketing,Content Strategist,21/07/2027,775000,Active,2026-10-25
+E0344,Sneha,Gupta,Operations,Operations Manager,2025-07-22,375000,Active,2026-07-21
+E0028,Priya,Iyer,Engineering,QA Engineer,2025-02-25,1125000,Active,2026-09-23
+E0197,Ananya,Das,Sales,Sales Executive,2022-03-24,"700,000",Resigned,2026-07-08
+E0055,Karan,Reddy,Engineering,DevOps Engineer,2019-12-07,2275000,Active,2026-11-17
+E0297,Karan,Iyer,Finance,Financial Analyst,2024-05-24,1000000,Active,2026-08-31
+E0242,Divya,Khan,Marketing,Marketing Manager,05/01/2022,1250000,Active,2026-08-07
+E0451,Priya,Iyer,Customer Support,Support Associate,11/08/2026,"450,000",Active,2026-07-08
+E0067,Meera,Patel,Engineering,DevOps Engineer,2019-05-27,1100000,Active,2026-10-17
+E0026,Pooja,Singh,Engineering,DevOps Engineer,08-Apr-2025,850000,Active,2026-08-30
+E0454,Isha,Verma,Customer Support,Support Team Lead,2020-10-17,"700,000",Active,2026-06-26
+E0277,Ananya,Mehta,Finance,Financial Analyst,2025-09-08,625000,Active,2026-06-15
+E0468,Aarav,Khan,Customer Support,Support Associate,2024-11-03,850000,Active,2026-11-03
+E0334,Rohan,Khan,Human Resources,HR Manager,30/09/2024,950000,Resigned,2026-11-25
+E0037,Rahul,Patel,Engineering,Senior Software Engineer,10/06/2025,1100000,Active,2026-11-19
+E0088,Meera,Das,Engineering,DevOps Engineer,2024-09-08,1450000,Active,2026-08-15
+E0126,Priya,Nair,Sales,Sales Executive,17/12/2021,1425000,Resigned,2026-06-24
+E0294,Neha,Verma,Finance,Financial Analyst,2019-07-13,1375000,Active,2026-06-19
+E0146,Arjun,Sharma,Sales,Sales Manager,16/08/2021,1450000,Active,2026-06-26
+E0073,Aarav,Verma,Engineering,DevOps Engineer,2020-08-24,1000000,Active,2026-08-23
+E0139,Divya,Das,Sales,Sales Manager,28/08/2025,1450000,Active,2026-07-28
+E0334,Rohan,Khan,Sales,HR Manager,2024-09-30,1150000,Resigned,2026-10-26
+E0463,Priya,Singh,Customer Support,Support Associate,2023-07-04,INR 800000,Active,2026-09-27
+E0479,Rahul,Mehta,Research & Development,Research Scientist,2021-04-25,2325000,Active,2026-08-24
+E0278,Siddharth,Gupta,Finance,Auditor,2023-01-30,1225000,Active,2026-08-18
+E0471,Aarav,Joshi,R&D,Data Scientist,2024-10-31,2050000,Active,2026-06-28
+E0340,Neha,Patel,Human Resources,HR Business Partner,16/04/2023,INR 975000,Active,2026-06-25
+E0264,Priya,Verma,Finance,Financial Analyst,20/01/2024,1675000,Active,2026-07-16
+E0478,Pooja,Gupta,RESEARCH & DEVELOPMENT,Data Scientist,2025-10-14,"2,350,000",Active,2026-11-22
+E0008,Meera,Verma,Engineering,DevOps Engineer,22/11/2022,2125000,Active,2026-08-30
+E0459,Ananya,Singh,Customer Support,Support Associate,15/08/2022,850000,Active,2026-12-04
+E0141,Neha,Mehta,Sales,Sales Manager,2024-11-22,1425000,Active,2026-07-30
+E0081,Ananya,Nair,Engineering,Software Engineer,2022-08-08,1825000,Active,2026-11-13
+E0411,Arjun,Gupta,Customer Support,Support Associate,2027-05-27,"700,000",Active,2026-06-25
+E0388,Rohan,Patel,OPERATIONS,Operations Manager,2023-05-03,400000,Active,2026-09-20
+E0489,Divya,Khan,Research & Development,Data Scientist,18/12/2023,"2,800,000",Active,2026-10-04
+E0226,Neha,Khan,  marketing ,Content Strategist,2024-02-14,475000,Active,2026-12-01
+E0164,Isha,Joshi,Sales,Sales Executive,02/12/2024,1300000,Active,2026-07-17
+E0273,Ananya,Mehta,Finance,Finance Manager,2023-04-24,775000,Active,2026-07-10
+E0142,Pooja,Sharma,Sales,Sales Manager,2026-04-24,INR 1100000,Active,2026-09-27
+E0147,Neha,Joshi,SALES,Sales Manager,2019-05-22,"600,000",Active,2026-09-25
+E0099,Divya,Nair,Engineering,DevOps Engineer,14/11/2022,800000,Resigned,2026-06-26
+E0103,Karan,Iyer,ENGINEERING,Software Engineer,2024-11-27,"950,000",Active,2026-07-07
+E0165,Arjun,Das,Sales,Sales Manager,29/06/2026,"400,000",Active,2026-10-23
+E0108,Priya,Gupta,ENGINEERING,DevOps Engineer,2024-08-14,"2,250,000",Active,2026-10-28
+E0473,Divya,Singh,Research & Development,ML Engineer,2024-05-03,2600000,Active,2026-11-01
+E0337,Aditya,Reddy,Human Resources,HR Manager,2020-02-20,675000,Active,2026-10-11
+E0415,Ananya,Sharma,Customer Support,Support Team Lead,2019-10-21,"600,000",Active,2026-10-06
+E0012,Rahul,Singh,Engineering,DevOps Engineer,2023-11-26,1475000,Active,2026-08-03
+E0356,Pooja,Joshi,OPERATIONS,Operations Manager,2020-02-28,"600,000",Active,2026-09-02
+E0338,Meera,Khan,Human Resources,HR Business Partner,2023-12-14,1050000,Active,2026-08-28
+E0425,Neha,Nair,Customer Support,Customer Success Manager,2020-04-06,875000,Active,2026-10-05
+E0053,Priya,Verma,Engineering,Engineering Manager,10/06/2023,1450000,Resigned,2026-06-30
+E0481,Rohan,Khan,Research & Development,ML Engineer,2024-12-14,1625000,Active,2026-06-14
+E0240,Rahul,Singh,Marketing,Content Strategist,2024-09-20,"875,000",Active,2026-10-06
+E0457,Aditya,Sharma,Customer Support,Support Team Lead,2026-06-19,775000,Active,2026-09-30
+E0386,Rohan,Mehta,Operations,Operations Manager,2024-03-19,625000,Active,2026-10-09
+E0396,Isha,Singh,Operations,Logistics Coordinator,2022-06-13,600000,Active,2026-09-04
+E0023,Siddharth,Verma,ENGINEERING,Senior Software Engineer,2021-06-23,725000,Active,2026-10-29
+E0160,Rohan,Verma,Sales,Business Development Rep,09/07/2020,1300000,Active,2026-10-29
+E0003,Karan,Das,Engineering,Engineering Manager,2023-08-18,1700000,Active,2026-06-02
+E0395,Aarav,Singh,OPERATIONS,Operations Associate,16/07/2023,1225000,Active,2026-06-10
+E0268,Sneha,Sharma,FINANCE,Finance Manager,18/10/2025,INR 1375000,Active,2026-11-04
+E0199,Neha,Singh,Sales,Business Development Rep,2026-07-11,650000,Active,2026-06-26
+E0434,Ananya,Khan,Customer Support,Support Associate,2022-02-09,475000,Resigned,2026-07-13
+E0440,Rahul,Nair,Customer Support,Customer Success Manager,2026-01-16,"600,000",Active,2026-11-03
+E0106,Pooja,Khan,Engineering,Software Engineer,2024-08-09,1950000,Active,2026-06-07
+E0068,Rohan,Gupta,ENGINEERING,Senior Software Engineer,2021-12-22,950000,Active,2026-09-15
+E0347,Ananya,Patel,Operations,Operations Manager,2027-07-23,1275000,Active,2026-09-08
+E0265,Priya,Iyer,FINANCE,Auditor,2021-05-29,1650000,Active,2026-10-24
+E0051,Rahul,Patel,Engineering,Software Engineer,2026-05-23,INR 1300000,Active,2026-11-21
+E0074,Karan,Khan,  engineering ,QA Engineer,2022-07-14,"1,175,000",Resigned,2026-09-16
+E0168,Rohan,Sharma,Sales,Account Manager,2020-11-12,450000,Active,2026-09-22
+E0159,Isha,Reddy,Sales,Sales Manager,2023-03-20,1150000,Active,2026-06-24
+E0379,Neha,Iyer,Operations,Logistics Coordinator,04/03/2027,625000,Active,2026-10-20
+E0368,Vikram,Nair,Operations,Logistics Coordinator,16/12/2025,1075000,Active,2026-11-08
+E0456,Aditya,Mehta,Customer Support,Support Team Lead,2024-08-30,,Active,2026-07-07
+E0098,Isha,Nair,Engineering,Engineering Manager,2025-04-26,INR 2025000,Active,2026-09-22
+E0079,Ananya,Nair,Engineering,Software Engineer,2026-10-22,"1,850,000",Resigned,2026-09-10
+E0257,Divya,Das,Marketing,Content Strategist,2025-09-08,725000,Active,2026-12-02
+E0248,Divya,Nair,Marketing,SEO Specialist,17-Sep-2024,"925,000",Active,2026-08-16
+E0493,Ananya,Mehta,r&d,Research Scientist,01/03/2019,1700000,Active,2026-10-19
+E0464,Aditya,Mehta,Customer Support,Support Associate,04/05/2025,INR 550000,Active,2026-07-16
+E0228,Rohan,Khan,Marketing,Marketing Manager,26-Jun-2025,525000,Active,2026-10-20
+E0048,Vikram,Singh,Engineering,Senior Software Engineer,01/04/2026,2200000,Active,2026-12-06
+E0472,Pooja,Verma,R&D,Data Scientist,2026-11-24,1525000,Active,2026-11-15
+E0020,Meera,Sharma,Engineering,Senior Software Engineer,2026-02-10,"850,000",Active,2026-06-18
+E0192,Priya,Mehta,Sales,Sales Manager,13-Nov-2026,550000,Active,2026-07-12
+E0058,Divya,Iyer,Engineering,Engineering Manager,2025-06-05,1200000,Active,2026-10-27
+E0449,Pooja,Nair,Customer Support,Support Associate,10/02/2023,"575,000",Active,2026-06-09
+E0446,Sneha,Reddy,Customer Support,Support Team Lead,17/08/2023,325000,Active,2026-08-07
+E0269,Aditya,Iyer,Finance,Finance Manager,2019-12-09,"625,000",Resigned,2026-10-01
+E0111,Priya,Khan,Engineering,Software Engineer,2022-06-15,900000,Active,2026-10-10
+E0155,Pooja,Das,Sales,Business Development Rep,2019-02-11,750000,Active,2026-07-03
+E0232,Rohan,Joshi,Marketing,Content Strategist,2024-10-24,550000,Active,2026-12-02
+E0191,Rahul,Khan,Sales,Account Manager,2021-03-12,575000,Active,2026-06-26
+E0122,Aditya,Iyer,Sales,Account Manager,19/01/2024,"550,000",Resigned,2026-08-24
+E0214,Isha,Verma,Marketing,Marketing Manager,02/04/2024,950000,Active,2026-06-21
+E0045,Isha,Joshi,Engineering,Software Engineer,2020-12-19,2225000,Active,2026-09-03
+E0428,Rahul,Sharma,Customer Support,Support Associate,26/12/2020,950000,Active,2026-10-13
+E0140,Aditya,Joshi,Sales,Sales Manager,2019-07-22,425000,Active,2026-09-25
+E0017,Siddharth,Sharma,Engineering,QA Engineer,02-Apr-2026,1575000,Active,2026-11-08
+E0364,Vikram,Nair,OPERATIONS,Operations Manager,2022-08-01,700000,Active,2026-06-24
+E0420,Pooja,Reddy,Customer Support,Customer Success Manager,2024-07-17,INR 500000,Active,2026-10-31
+E0362,Ananya,Gupta,Operations,Logistics Coordinator,22/05/2026,1175000,Active,2026-07-04
+E0466,Rohan,Patel,Customer Support,Support Associate,2023-03-25,900000,Active,2026-07-25
+E0385,Aditya,Joshi,Operations,Logistics Coordinator,2024-09-13,1075000,Active,2026-09-11
+E0060,Sneha,Mehta,ENGINEERING,Software Engineer,06/12/2022,,Active,2026-07-31
+E0305,Isha,Gupta,Finance,Financial Analyst,2019-03-19,500000,Active,2026-09-04
+E0096,Arjun,Khan,Engineering,Software Engineer,25-Jul-2025,"1,525,000",Active,2026-11-23
+E0200,Rahul,Gupta,Sales,Account Manager,2018-08-30,INR 1175000,Active,2026-11-28
+E0311,Rohan,Iyer,Human Resources,HR Manager,01-Sep-2023,450000,Active,2026-07-14
+E0293,Isha,Iyer,  finance ,Financial Analyst,11/05/2023,775000,Active,2026-09-24
+E0085,Arjun,Khan,Engineering,Senior Software Engineer,2025-10-19,1750000,Active,2026-06-08
+E0274,Siddharth,Das,Finance,Finance Manager,2023-10-09,1675000,Active,2026-11-18
+E0491,Karan,Das,Research & Development,Research Scientist,2024-03-27,1125000,Active,2026-06-10
+E0193,Sneha,Das,Sales,Account Manager,23/01/2025,850000,Active,2026-07-31
+E0445,Ananya,Patel,Customer Support,Support Team Lead,2023-12-05,475000,Active,2026-09-08
+E0016,Ananya,Mehta,Engineering,Engineering Manager,2025-11-25,"1,275,000",Active,2026-07-11
+E0144,Ananya,Verma,Sales,Account Manager,2026-03-11,"825,000",Active,2026-12-08
+E0077,Meera,Gupta,ENGINEERING,DevOps Engineer,16-Oct-2025,2300000,Active,2026-08-05
+E0034,Priya,Sharma,Engineering,Engineering Manager,29-Sep-2023,"975,000",Resigned,2026-06-21
+E0182,Priya,Reddy,Sales,Sales Executive,2022-08-20,450000,Active,2026-08-13
+E0490,Neha,Singh,Research & Development,ML Engineer,26/07/2026,925000,Active,2026-07-04
+E0485,Vikram,Nair,Research & Development,R&D Manager,25/07/2024,1725000,Active,2026-06-02
+E0447,Meera,Patel,Customer Support,Customer Success Manager,2019-12-23,775000,Active,2026-08-28
+E0351,Isha,Gupta,  operations ,Logistics Coordinator,21/12/2024,1225000,Resigned,2026-07-15
+E0296,Karan,Das,FINANCE,Accountant,2025-09-03,1700000,Active,2026-11-28
+E0486,Priya,Joshi,Research & Development,ML Engineer,2025-01-08,2600000,Active,2026-10-14
+E0010,Meera,Gupta,Engineering,DevOps Engineer,2023-11-24,1875000,Active,2026-08-23
+E0433,Aditya,Nair,Customer Support,Support Associate,12/06/2021,950000,Resigned,2026-07-27
+E0285,Karan,Das,FINANCE,Accountant,05/12/2018,1050000,Active,2026-06-05
+E0162,Priya,Patel,Sales,Sales Manager,23-Oct-2023,950000,Active,2026-10-02
+E0348,Aditya,Nair,Operations,Operations Associate,23/08/2022,"925,000",Active,2026-11-28
+E0372,Aditya,Mehta,Operations,Logistics Coordinator,2025-04-30,750000,Active,2026-06-25
+E0290,Priya,Joshi,Finance,Financial Analyst,06/08/2024,1225000,Active,2026-08-28
+E0465,Pooja,Nair,  customer support ,Customer Success Manager,2022-03-25,875000,Active,2026-11-24
+E0345,Siddharth,Nair,Operations,Logistics Coordinator,2023-12-27,"550,000",Active,2026-11-28
+E0029,Vikram,Iyer,Engineering,Senior Software Engineer,2022-05-08,"2,175,000",Active,2026-10-19
+E0381,Karan,Das,Operations,Logistics Coordinator,2022-01-28,1100000,Active,2026-08-01
+E0482,Vikram,Gupta,Research & Development,ML Engineer,19/10/2022,2600000,Resigned,2026-07-07
+E0417,Siddharth,Gupta,Customer Support,Support Associate,2024-11-11,"475,000",Active,2026-09-14
+E0402,Aditya,Das,Operations,Operations Manager,2022-04-16,850000,Active,2026-10-04
+E0237,Rahul,Das,Marketing,SEO Specialist,2026-03-08,1150000,Active,2026-06-28
+E0172,Rahul,Verma,  sales ,Sales Executive,2024-08-08,600000,Active,2026-11-28
+E0275,Karan,Singh,Finance,Accountant,2024-09-27,1425000,Active,2026-10-23
+E0236,Priya,Gupta,Marketing,Marketing Manager,26-Aug-2023,600000,Active,2026-08-20
+E0322,Rohan,Gupta,hr,HR Manager,12/10/2023,975000,Active,2026-06-23
+E0080,Karan,Verma,Engineering,Engineering Manager,2025-11-18,1125000,Active,2026-08-17
+E0247,Siddharth,Gupta,Marketing,Content Strategist,2022-11-10,725000,Active,2026-11-05
+E0070,Aarav,Nair,ENGINEERING,DevOps Engineer,2023-06-30,INR 1200000,Active,2026-09-16
+E0331,Karan,Nair,Human Resources,Recruiter,09/10/2025,425000,Active,2026-11-29
+E0019,Aarav,Nair,Engineering,QA Engineer,2024-02-27,"2,275,000",Active,2026-08-18
+E0409,Rohan,Gupta,  operations ,Operations Manager,2022-12-27,1000000,Active,2026-08-23
+E0243,Neha,Iyer,Marketing,SEO Specialist,2019-01-27,975000,Active,2026-10-20
+E0246,Karan,Nair,Marketing,Marketing Manager,2024-01-24,450000,Active,2026-09-30
+E0345,Siddharth,Nair,Operations,Logistics Coordinator,2023-12-27,"550,000",Active,2026-11-28
+E0174,Rahul,Nair,Sales,Business Development Rep,2024-12-29,1100000,Active,2026-09-12
+E0450,Vikram,Verma,Customer Support,Support Team Lead,2021-03-27,"975,000",Active,2026-07-03
+E0170,Ananya,Patel,SALES,Business Development Rep,2024-06-06,"450,000",Active,2026-11-01
+E0496,Ananya,Patel,Research & Development,Research Scientist,2025-09-12,1275000,Active,2026-08-07
+E0090,Isha,Das,Engineering,Engineering Manager,2022-12-26,1475000,Active,2026-07-30
+E0427,Pooja,Sharma,Customer Support,Support Team Lead,2026-04-14,875000,Active,2026-07-16
+E0015,Rohan,Iyer,ENGINEERING,DevOps Engineer,2024-08-27,1600000,Resigned,2026-06-03
+E0484,Priya,Sharma,Research & Development,R&D Manager,28/03/2022,2000000,Active,2026-06-23
+E0292,Pooja,Singh,Finance,Financial Analyst,29/12/2022,700000,Active,2026-06-15
+E0371,Rohan,Mehta,Operations,Logistics Coordinator,2022-07-10,"975,000",Active,2026-06-14
+E0203,Siddharth,Verma,Sales,Sales Executive,2025-09-13,1050000,Active,2026-10-10
+E0175,Aarav,Reddy,Sales,Account Manager,13/11/2025,900000,Active,2026-09-01
+E0480,Neha,Patel,Research & Development,Data Scientist,02-Mar-2023,"1,800,000",Active,2026-10-28
+E0352,Sneha,Khan,Operations,Logistics Coordinator,10/06/2020,1150000,Active,2026-08-31
+E0059,Rahul,Khan,ENGINEERING,DevOps Engineer,20/04/2023,1575000,Active,2026-12-06
+E0004,Sneha,Das,Engineering,DevOps Engineer,2022-03-21,1075000,Active,2026-06-27
+E0393,Pooja,Khan,Operations,Operations Manager,2023-09-13,1175000,Active,2026-07-11
+E0166,Aditya,Verma,Sales,Account Manager,2025-01-16,500000,Active,2026-09-05
+E0282,Siddharth,Iyer,Finance,Auditor,2019-12-05,1625000,Active,2026-08-29
+E0260,Pooja,Singh,Marketing,Content Strategist,2025-05-19,1325000,Active,2026-07-06
+E0154,Divya,Khan,Sales,Sales Executive,2019-09-03,1325000,Active,2026-06-28
+E0158,Isha,Khan,Sales,Account Manager,2023-08-21,850000,Active,2026-08-20
+E0035,Sneha,Verma,ENGINEERING,Engineering Manager,2019-05-01,INR 1375000,Resigned,2026-10-24
+E0405,Aditya,Verma,OPERATIONS,Operations Manager,2024-08-10,"975,000",Active,2026-08-14
+E0131,Divya,Mehta,Sales,Account Manager,2019-06-26,"1,475,000",Active,2026-09-17
+E0145,Isha,Nair,Sales,Account Manager,2026-12-02,500000,Active,2026-09-13
+E0354,Isha,Mehta,Operations,Logistics Coordinator,2023-08-16,825000,Active,2026-06-08
+E0104,Rohan,Sharma,ENGINEERING,Senior Software Engineer,01/11/2025,1975000,Active,2026-08-13
+E0328,Siddharth,Reddy,Human Resources,HR Manager,2025-11-30,1475000,Active,2026-08-22
+E0006,Siddharth,Joshi,Engineering,Software Engineer,2026-07-13,825000,Active,2026-11-08
+E0109,Isha,Mehta,Engineering,DevOps Engineer,29/08/2026,1300000,Active,2026-11-19
+E0327,Ananya,Gupta,Human Resources,HR Business Partner,2018-07-22,775000,Active,2026-08-24
+E0413,Karan,Iyer,Customer Support,Support Team Lead,2025-11-27,"350,000",Active,2026-06-20
+E0287,Meera,Das,Finance,Accountant,30/04/2023,1200000,Active,2026-06-15
+E0180,Pooja,Khan,Sales,Business Development Rep,17/10/2025,1100000,Resigned,2026-08-22
+E0171,Priya,Sharma,Sales,Account Manager,2022-04-19,"1,250,000",Active,2026-08-14
+E0024,Meera,Sharma,Engineering,Software Engineer,2025-01-31,-450000,Resigned,2026-08-24
+E0212,Rahul,Patel,Marketing,Marketing Executive,2025-08-12,1300000,Active,2026-09-07
+E0213,Rahul,Gupta,Marketing,Marketing Manager,2025-07-08,"1,325,000",Active,2026-06-22
+E0316,Rahul,Iyer,Human Resources,Recruiter,19/12/2025,"1,200,000",Active,2026-08-28
+E0410,Vikram,Verma,Operations,Operations Manager,02/07/2022,725000,Active,2026-08-16
+E0107,Rohan,Singh,Engineering,Engineering Manager,2024-01-11,"2,400,000",Active,2026-08-08
+E0435,Rohan,Das,customer support,Customer Success Manager,2024-06-20,625000,Active,2026-08-03
+E0378,Siddharth,Singh,Operations,Operations Associate,2026-03-13,1075000,Active,2026-09-07
+E0494,Arjun,Khan,Research & Development,ML Engineer,2021-12-18,2100000,Active,2026-11-17
+E0408,Ananya,Joshi,Operations,Logistics Coordinator,2026-04-17,775000,Active,2026-07-01
+E0321,Ananya,Verma,Human Resources,HR Executive,2026-08-16,800000,Active,2026-07-04
+E0239,Aditya,Nair,Marketing,Marketing Manager,2022-03-23,"1,225,000",Resigned,2026-12-02
+E0013,Arjun,Das,Engineering,Engineering Manager,2023-10-26,"1,375,000",Active,2026-07-06
+E0061,Divya,Singh,Engineering,Senior Software Engineer,2020-01-24,1125000,Active,2026-06-19
+E0001,Ananya,Sharma,ENGINEERING,QA Engineer,2022-03-13,1950000,Active,2026-10-18
+E0100,Karan,Mehta,Engineering,Senior Software Engineer,11/02/2022,975000,Active,2026-06-20
+E0149,Meera,Gupta,Sales,Account Manager,2027-02-13,"625,000",Active,2026-07-30
+E0399,Neha,Singh,Marketing,Logistics Coordinator,2024-06-04,1200000,Active,2026-10-03
+E0120,Neha,Reddy,ENGINEERING,Engineering Manager,13/07/2025,1475000,Active,2026-07-19
+E0313,Priya,Singh,HR,Recruiter,18-Oct-2026,925000,Active,2026-06-20
+E0453,Rahul,Patel,Customer Support,Customer Success Manager,2023-01-07,850000,Active,2026-10-12
+E0093,Ananya,Singh,Engineering,QA Engineer,2021-04-02,"1,225,000",Active,2026-07-03
+E0414,Aarav,Verma,Customer Support,Support Associate,2026-08-16,875000,Active,2026-08-24
+E0253,Isha,Gupta,Marketing,Marketing Manager,30/07/2025,900000,Active,2026-09-29
+E0146,Arjun,Sharma,Sales,Sales Manager,16/08/2021,1450000,Active,2026-06-26
+E0324,Aditya,Verma,Human Resources,Recruiter,27/03/2024,1150000,Active,2026-08-08
+E0374,Aarav,Das,  operations ,Logistics Coordinator,2025-08-05,1000000,Active,2026-07-29
+E0267,Siddharth,Patel,Finance,Financial Analyst,2025-06-19,"700,000",Active,2026-08-05
+E0255,Aditya,Reddy,Marketing,Content Strategist,30/09/2023,750000,Active,2026-12-02
+E0289,Rahul,Singh,Finance,Finance Manager,2026-12-05,"1,175,000",Active,2026-08-10
+E0315,Aditya,Verma,  human resources ,HR Business Partner,04/05/2021,"1,025,000",Active,2026-11-21
+E0133,Neha,Nair,  sales ,Sales Manager,01-Jun-2026,425000,Active,2026-09-10
+E0363,Meera,Gupta,Operations,Operations Manager,07/05/2022,1075000,Active,2026-10-04
+E0266,Ananya,Reddy,Finance,Finance Manager,25-Nov-2023,1200000,Active,2026-07-05
+E0325,Divya,Patel,Human Resources,HR Manager,2020-03-26,875000,Active,2026-10-02
+E0438,Meera,Gupta,Customer Support,Support Team Lead,2019-01-18,500000,Active,2026-06-27

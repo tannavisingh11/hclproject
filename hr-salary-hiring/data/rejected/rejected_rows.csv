@@ -1,0 +1,31 @@
+employee_id,first_name,last_name,department,job_title,hire_date,salary,status,last_updated,reject_reason
+E0056,Ananya,Das,Engineering,QA Engineer,2024-12-07,1400000.0,Active,2026-08-15,exact duplicate row
+E0083,Vikram,Iyer,Engineering,Senior Software Engineer,2025-11-30,1150000.0,Active,2026-10-16,exact duplicate row
+E0092,Karan,Das,Engineering,DevOps Engineer,2022-10-29,2350000.0,Active,2026-08-12,exact duplicate row
+E0026,Pooja,Singh,Engineering,DevOps Engineer,2025-04-08,850000.0,Active,2026-08-30,exact duplicate row
+E0472,Pooja,Verma,Research & Development,Data Scientist,2026-11-24,1525000.0,Active,2026-11-15,exact duplicate row
+E0214,Isha,Verma,Marketing,Marketing Manager,2024-04-02,950000.0,Active,2026-06-21,exact duplicate row
+E0045,Isha,Joshi,Engineering,Software Engineer,2020-12-19,2225000.0,Active,2026-09-03,exact duplicate row
+E0345,Siddharth,Nair,Operations,Logistics Coordinator,2023-12-27,550000.0,Active,2026-11-28,exact duplicate row
+E0313,Priya,Singh,Human Resources,Recruiter,2026-10-18,925000.0,Active,2026-06-20,exact duplicate row
+E0146,Arjun,Sharma,Sales,Sales Manager,2021-08-16,1450000.0,Active,2026-06-26,exact duplicate row
+E0334,Rohan,Khan,Sales,HR Manager,2024-09-30,1150000.0,Resigned,2026-10-26,superseded duplicate employee_id (older last_updated)
+E0345,Siddharth,Nair,Finance,Logistics Coordinator,2023-12-27,700000.0,Active,2026-10-29,superseded duplicate employee_id (older last_updated)
+E0379,Neha,Iyer,Operations,Logistics Coordinator,2027-03-04,625000.0,Active,2026-10-20,superseded duplicate employee_id (older last_updated)
+E0395,Aarav,Singh,Operations,Operations Associate,2023-07-16,1225000.0,Active,2026-06-10,superseded duplicate employee_id (older last_updated)
+E0399,Neha,Singh,Operations,Logistics Coordinator,2024-06-04,1050000.0,Active,2026-09-03,superseded duplicate employee_id (older last_updated)
+E0444,Pooja,Singh,Human Resources,Support Associate,2018-03-29,950000.0,Resigned,2026-08-31,superseded duplicate employee_id (older last_updated)
+E0149,Meera,Gupta,Sales,Account Manager,2027-02-13,625000.0,Active,2026-07-30,future hire_date
+E0161,Rahul,Mehta,Sales,Sales Executive,2027-08-26,1425000.0,Active,2026-12-02,future hire_date
+E0185,Ananya,Reddy,Sales,Sales Executive,2027-07-15,450000.0,Active,2026-09-21,future hire_date
+E0219,Priya,Nair,Marketing,Content Strategist,2027-07-21,775000.0,Active,2026-10-25,future hire_date
+E0347,Ananya,Patel,Operations,Operations Manager,2027-07-23,1275000.0,Active,2026-09-08,future hire_date
+E0379,Neha,Iyer,Engineering,Logistics Coordinator,2027-03-04,775000.0,Active,2026-11-19,future hire_date
+E0411,Arjun,Gupta,Customer Support,Support Associate,2027-05-27,700000.0,Active,2026-06-25,future hire_date
+E0437,Sneha,Iyer,Customer Support,Support Team Lead,2027-06-06,675000.0,Active,2026-10-01,future hire_date
+E0024,Meera,Sharma,Engineering,Software Engineer,2025-01-31,-450000.0,Resigned,2026-08-24,missing or invalid salary
+E0049,Rahul,Iyer,Engineering,Senior Software Engineer,2022-12-26,,Active,2026-09-29,missing or invalid salary
+E0060,Sneha,Mehta,Engineering,Software Engineer,2022-12-06,,Active,2026-07-31,missing or invalid salary
+E0389,Ananya,Khan,Operations,Operations Manager,2024-06-07,,Active,2026-07-15,missing or invalid salary
+E0436,Rohan,Reddy,Customer Support,Support Team Lead,2025-01-01,,Active,2026-09-16,missing or invalid salary
+E0456,Aditya,Mehta,Customer Support,Support Team Lead,2024-08-30,,Active,2026-07-07,missing or invalid salary

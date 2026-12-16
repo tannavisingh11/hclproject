@@ -1,0 +1,5 @@
+__pycache__/
+*.log
+*.bad
+*.dsc
+.DS_Store

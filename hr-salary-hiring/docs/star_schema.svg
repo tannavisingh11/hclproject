@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" font-family="Arial,sans-serif" font-size="13">
+<rect width="900" height="470" fill="#fff"/>
+<defs><marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#555"/></marker></defs>
+<g stroke="#555" stroke-width="1.5" marker-end="url(#a)" fill="none">
+<line x1="330" y1="235" x2="215" y2="120"/><line x1="570" y1="235" x2="685" y2="120"/>
+<line x1="450" y1="330" x2="450" y2="400"/><line x1="215" y1="400" x2="215" y2="360" stroke-dasharray="4"/></g>
+<g stroke="#2f6f9f" stroke-width="2">
+<rect x="330" y="150" width="240" height="190" rx="6" fill="#eaf3fa"/>
+<rect x="60" y="30" width="310" height="90" rx="6" fill="#fff"/>
+<rect x="530" y="30" width="310" height="140" rx="6" fill="#fff" transform="translate(0,-10)"/>
+<rect x="330" y="400" width="240" height="60" rx="6" fill="#fff"/>
+<rect x="60" y="400" width="310" height="0" fill="#fff"/></g>
+<g font-weight="bold" fill="#1d4e72"><text x="345" y="172">FACT_EMPLOYEE</text><text x="75" y="52">DIM_DEPARTMENT</text><text x="545" y="32">DIM_DATE</text><text x="345" y="422">DIM_JOB</text></g>
+<g fill="#222">
+<text x="345" y="196">PK employee_id</text><text x="345" y="216">FK department_key</text><text x="345" y="236">FK job_key</text><text x="345" y="256">FK hire_date_key</text>
+<text x="345" y="276">salary</text><text x="345" y="296">salary_band</text><text x="345" y="316">salary_band_order</text><text x="345" y="336">status</text>
+<text x="75" y="76">PK department_key</text><text x="75" y="96">department_name (unique)</text>
+<text x="545" y="56">PK date_key (YYYYMMDD)</text><text x="545" y="76">full_date</text><text x="545" y="96">year_num, quarter_num, month_num</text><text x="545" y="116">month_name, year_month</text>
+<text x="345" y="444">PK job_key · job_title · FK department_key</text></g>
+<text x="590" y="205" fill="#555">many fact rows → one date</text><text x="110" y="205" fill="#555">many → one department</text>
+<text x="460" y="372" fill="#555">many → one job</text><text x="20" y="460" fill="#555">DIM_JOB.department_key also references DIM_DEPARTMENT</text>
+</svg>
